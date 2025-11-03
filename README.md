@@ -1,4 +1,4 @@
-## Hi there 👋
+## Yoyoyo 💬 Ask me about TRICHOCEREUS & OTHER CACTUS
 
 <!--
 **cactusrx/cactusrx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
